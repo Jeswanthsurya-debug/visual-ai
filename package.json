@@ -1,0 +1,10 @@
+{
+  "name": "visual-task-factory",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node local/server.js",
+    "test": "node --test tests/pipeline.test.js",
+    "gen": "node pipeline.js gen 200",
+    "eval": "node pipeline.js eval gemini-3.8-flash"
+  }
+}
